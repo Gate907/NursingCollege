@@ -45,7 +45,9 @@ a:hover { opacity: 0.85; }
 
 @media (max-width: 768px) {
   .navbar__toggle { display: block; }
-  .navbar__list { display: none; flex-direction: column; gap: 8px; padding: 10px 0; }
+  .navbar__list { position: absolute; left: 0; right: 0; top: 100%; background: var(--color-bg); border-bottom: 1px solid var(--color-border); display: none; flex-direction: column; gap: 0; padding: 8px 0; }
+  .navbar__list li a { display: block; padding: 12px 16px; border-radius: 0; }
+  .navbar__list li a.active { background: var(--color-surface); }
   .navbar__list.is-open { display: flex; }
 }
 
